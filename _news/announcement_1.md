@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Xinyue (Rose) on her admission to **School of Medicine, Sun Yat-sen University**, one of the leading medical universities in Guangzhou (Canton), China!
+Congratulations to Xinyue (Rose) on her admission to **School of Medicine, Sun Yat-sen University**, top medical universities in China!
