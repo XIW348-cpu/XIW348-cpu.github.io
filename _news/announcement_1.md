@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Xinyue (Rose) on her admission to **School of Medicine, Sun Yat-sen University**, top medical universities in China!
+Admission to **School of Medicine, Sun Yat-sen University**, top medical universities in China!
