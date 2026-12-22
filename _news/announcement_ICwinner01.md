@@ -6,4 +6,4 @@ related_posts: false
 ---
 
 Selected as **Mercy Vision Institute Scientific Image Contest Winner 2025** !
- **https://eyeandear.org/2025/10/the-art-of-vision-science/**!
+ **https://eyeandear.org/2025/10/the-art-of-vision-science**!
