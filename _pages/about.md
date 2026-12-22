@@ -34,7 +34,7 @@ My long-term goal is to become a clinician-scientist, bridging engineering and c
 
 Ophthalmic Imaging · 3D Biomedical Microscopy · Image Segmentation · Quantitative Image Analysis · Machine Learning · AI for Science
 
-## Ophthalmic surgical experience
+## Ophthalmic Surgical Experience
 Trabeculectomy · Eyelid tumor excision · Corneal laceration repair · Eye enucleation · Orbital exenteration
 
 ## Education
