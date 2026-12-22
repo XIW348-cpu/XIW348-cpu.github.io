@@ -5,7 +5,7 @@ inline: true
 related_posts: false
 ---
 
-Presented poster at **2025 ISER/BrightFocus Glaucoma Symposium: Concepts and Breakthroughs in Glaucoma**, in Atlanta, GA! Selected as a Travel Fellow for the symposium!
+Presented poster at **2025 ISER/BrightFocus Glaucoma Symposium: Concepts and Breakthroughs in Glaucoma**, in Atlanta, Georgia! Selected as a Travel Fellow for the symposium!
 <div style="text-align: center; margin-top: 12px;">
   <img
     src="/assets/img/ISER01.jpg"
