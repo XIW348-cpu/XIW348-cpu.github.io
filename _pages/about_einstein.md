@@ -1,5 +1,7 @@
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi there!
 
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I am a Bioengineering PhD researcher with a clinical background in ophthalmology and hands-on experience in 3D biomedical imaging and quantitative image analysis.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My technical experience includes multiphoton, confocal, and light-sheet microscopy, deep learning-based vessel segmentation, and MATLAB-based image quantification. Interested in developing computational imaging pipelines to extract meaningful biological biomarkers and advance AI-driven biomedical research.
+
+My long-term goal is to become a clinician-scientist, bridging engineering and clinical medicine to translate scientific discoveries into meaningful improvements in patient care. I hope to develop imaging-based biomarkers that enable earlier diagnosis, better disease monitoring, and more effective treatments for eye diseases, ultimately helping preserve and restore vision and improve patients’ quality of life.
