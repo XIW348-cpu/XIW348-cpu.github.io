@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Xinyue (Rose) on her admission to the Ophthalmology Residency Program at **Zhongshan Ophthalmic Center, Sun Yat-sen University**, TOP1 institute in ophthalmology in China!
+Admission to the Ophthalmology Residency Program at **Zhongshan Ophthalmic Center, Sun Yat-sen University**, TOP1 institute in ophthalmology in China!
