@@ -6,3 +6,4 @@ related_posts: false
 ---
 
 Presented poster at **ARVO 2024**, in Seattle, WA!
+![ARVO 2024 Poster Presentation](/assets/img/ARVO2024.jpeg)
