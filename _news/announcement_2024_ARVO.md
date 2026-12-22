@@ -5,7 +5,9 @@ inline: true
 related_posts: false
 ---
 
-Presented poster at **The Association for Research in Vision and Ophthalmology (ARVO) annual meeting 2024** in Seattle, Washington. The abstract can be find here **(https://iovs.arvojournals.org/view/journals/iovs/65/7/article-p2479.xml)**!
+Presented poster at **The Association for Research in Vision and Ophthalmology (ARVO) annual meeting 2024** in Seattle, Washington. 
+
+The abstract can be find here **(https://iovs.arvojournals.org/view/journals/iovs/65/7/article-p2479.xml)**!
 
 <div style="text-align: center; margin-top: 12px;">
   <img
