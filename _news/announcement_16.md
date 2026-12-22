@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Completed a 3-month clinical rotation in **Pediatric Ophthalmology and Ocular Genetics Department** at ZOC! 
+Completed a 3-month clinical rotation in **Strabismus and Amblyopia Department** at ZOC! 
