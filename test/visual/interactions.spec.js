@@ -71,31 +71,17 @@ test("repositories page renders external stat cards with deterministic fixtures"
   await expect(page.locator('img[src*="github-profile-trophy"]')).toHaveCount(0);
 });
 
-test("blog pagination uses core Tailwind-native styling contract", async ({ page }) => {
+test("News page links to individual announcements", async ({ page }) => {
   await preparePage(page, "light");
-  await page.goto("/al-folio/blog/", { waitUntil: "networkidle" });
+  await page.goto("/al-folio/news/", { waitUntil: "networkidle" });
   await stabilizeVisuals(page);
 
-  const pagination = page.locator(".af-pagination");
-  await expect(pagination.first()).toBeVisible();
-
-  const pageLink = page.locator(".af-page-link").first();
-  await expect(pageLink).toBeVisible();
-
-  const styles = await pageLink.evaluate((node) => {
-    const computed = window.getComputedStyle(node);
-    return {
-      borderTopWidth: computed.borderTopWidth,
-      backgroundColor: computed.backgroundColor,
-      paddingTop: computed.paddingTop,
-      paddingLeft: computed.paddingLeft,
-    };
-  });
-
-  expect(styles.borderTopWidth).not.toBe("0px");
-  expect(styles.backgroundColor).not.toBe("rgba(0, 0, 0, 0)");
-  expect(styles.paddingTop).not.toBe("0px");
-  expect(styles.paddingLeft).not.toBe("0px");
+  await expect(page.getByRole("heading", { name: "News", level: 1 })).toBeVisible();
+  const announcement = page.getByRole("link", { name: "A long announcement with details" });
+  await expect(announcement).toHaveAttribute("href", /\/news\/announcement_2/);
+  await announcement.click();
+  await expect(page).toHaveURL(/\/news\/announcement_2/);
+  await expect(page.getByText("Announcements and news can be much longer")).toBeVisible();
 });
 
 test("navbar menu stays right-aligned on desktop pages", async ({ page }, testInfo) => {
