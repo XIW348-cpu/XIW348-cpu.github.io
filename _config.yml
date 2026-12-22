@@ -2,18 +2,17 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Xinyue Wang
+title: Xin-yue WANG
 first_name: Xinyue
-middle_name:
-last_name: Wang
+middle_name: Rose
+last_name: WANG
 contact_note: >
   For research and academic inquiries.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic website of Xinyue Wang, a Bioengineering PhD student at the University of Pittsburgh.
+  Academic website of Xinyue (Rose) WANG, a Bioengineering PhD student at the University of Pittsburgh.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: biomedical imaging, ophthalmology, computational analysis, 3D microscopy, image segmentation, machine learning, bioengineering
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
