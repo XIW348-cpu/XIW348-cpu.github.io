@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Graduated with distinction, ranking in the top 30 of the medical school. Received an examination exemption for ophthalmology residency admission and commenced Master's studies in Ophthalmology at Zhongshan Ophthalmic Center, Sun Yat-sen University (Top 1 ophthalmic center in China), focusing on neurodegeneration research.
+Graduated with distinction (Top 30). Received an examination exemption for **ophthalmology residency admission**!
